@@ -26,6 +26,10 @@ export const metadata: Metadata = {
       "Google DeepMindが発表した、AIによる画像・動画生成の効率と品質を同時に向上させる新しい技術。",
     type: "website",
   },
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({
